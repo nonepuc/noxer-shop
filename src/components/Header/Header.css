@@ -1,0 +1,128 @@
+.header {
+  background: #fff;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 12px 16px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header--search {
+  background: #f8f9fa;
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.header__back-btn,
+.header__menu-btn {
+  background: none;
+  border: none;
+  padding: 8px;
+  color: #666;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.header__back-btn:hover,
+.header__menu-btn:hover {
+  background-color: #f5f5f5;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.header__logo-icon {
+  width: 32px;
+  height: 32px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.header__logo-text {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.header__search {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.header__search--full {
+  flex: 1;
+}
+
+.header__search-input {
+  width: 100%;
+  padding: 10px 40px 10px 16px;
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  font-size: 14px;
+  background: #f8f9fa;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.header__search-input:focus {
+  border-color: #667eea;
+  background: white;
+}
+
+.header__search-btn {
+  position: absolute;
+  right: 8px;
+  background: none;
+  border: none;
+  padding: 8px;
+  color: #666;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.header__clear-btn {
+  position: absolute;
+  right: 8px;
+  background: none;
+  border: none;
+  padding: 8px;
+  color: #666;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.header__clear-btn:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 8px 12px;
+  }
+  
+  .header__container {
+    gap: 8px;
+  }
+  
+  .header__logo-text {
+    display: none;
+  }
+}

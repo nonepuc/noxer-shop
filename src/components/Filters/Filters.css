@@ -1,0 +1,72 @@
+.filters {
+  padding: 12px 16px;
+  background: white;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.filters__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.filters__buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.filters__button {
+  background: #f8f9fa;
+  border: 1px solid #e9ecef;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #666;
+  letter-spacing: 0.5px;
+}
+
+.filters__button:hover {
+  background: #e9ecef;
+}
+
+.filters__button--active {
+  background: #667eea;
+  border-color: #667eea;
+  color: white;
+}
+
+.filters__clear {
+  background: none;
+  border: none;
+  color: #667eea;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background-color 0.2s;
+}
+
+.filters__clear:hover {
+  background: rgba(102, 126, 234, 0.1);
+}
+
+@media (max-width: 480px) {
+  .filters {
+    padding: 8px 12px;
+  }
+  
+  .filters__button {
+    padding: 6px 12px;
+    font-size: 11px;
+  }
+  
+  .filters__clear {
+    font-size: 13px;
+  }
+}
